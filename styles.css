@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #ff69b4, #ffb6c1);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 600px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.heart {
+    font-size: 5em;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+p {
+    font-size: 1.5em;
+    margin: 20px 0;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    font-size: 1.2em;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#yes-btn {
+    background: #ff1493;
+    color: white;
+}
+
+#yes-btn:hover {
+    background: #ff69b4;
+}
+
+#no-btn {
+    background: #dc143c;
+    color: white;
+}
+
+#no-btn:hover {
+    background: #b22222;
+}
+
+#response {
+    font-size: 2em;
+    margin-top: 20px;
+    color: #ffd700;
+}
+
+.hidden {
+    display: none;
+}
